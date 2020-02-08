@@ -21,4 +21,4 @@ Un-Named Platformer is NOT DONE! Install at your own risk.
 2. Run the command `sudo apt-get --purge remove un-named-platformer`
 3. Enter password if prompted
 ## That's it
-If you want to build it yourself, you will need node.js and some clue about what you are doing. See [Building Youself](https://github.com/gavinhsmith/Un-Named-Platformer/wiki/Building-Yourself) for instructions.
+If you want to build it yourself, you will need node.js and some clue about what you are doing. See [Building Yourself](https://github.com/gavinhsmith/Un-Named-Platformer/wiki/Building-Yourself) for instructions.
