@@ -8,7 +8,7 @@ Un-Named Platformer is NOT DONE! Install at your own risk.
 ## Playing the game
 1. Startup the application
 2. Use the mouse or controller to navigate menus<br>
-### Some bugs are currently present, as that is the nature of software. Please check (PAGE) for more information.
+### Some bugs are currently present, as that is the nature of software. Please check [Known Bugs](https://github.com/gavinhsmith/Un-Named-Platformer/wiki/Known-Bugs) for more information.
 ## Uninstallation
 ### Windows
 1. Go to Control Panel
@@ -21,4 +21,4 @@ Un-Named Platformer is NOT DONE! Install at your own risk.
 2. Run the command `sudo apt-get --purge remove un-named-platformer`
 3. Enter password if prompted
 ## That's it
-If you want to build it yourself, you will need node.js and some clue about what you are doing. See [Page]() for instructions.
+If you want to build it yourself, you will need node.js and some clue about what you are doing. See [Building Youself](https://github.com/gavinhsmith/Un-Named-Platformer/wiki/Building-Yourself) for instructions.
