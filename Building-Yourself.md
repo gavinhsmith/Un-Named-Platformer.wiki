@@ -11,6 +11,6 @@ Then, grab the latest source of Un-Named Platformer.
 2. Go into the folder
 3. Open the console app
 4. Run `npm i` to install the dependencies
-5. Run `npm run help` for further information
+5. Run `npm run help-win` or `npm run help-deb` for further information
 
 That's it. You build it yourself.
