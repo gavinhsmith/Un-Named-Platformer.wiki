@@ -7,7 +7,7 @@ Un-Named Platformer is NOT DONE! Install at your own risk.
 2. Run the executable
 ## Playing the game
 1. Startup the application
-2. Use the mouse or controller to navigate menus **Only use Nintendo Switch Pro Controller, or it will crash**<br>
+2. Use the mouse or controller to navigate menus. **Only use Nintendo Switch Pro Controller, or it will crash.**<br>
 ### Some bugs are currently present, as that is the nature of software. Please check [Known Bugs](https://github.com/gavinhsmith/Un-Named-Platformer/wiki/Known-Bugs) for more information.
 ## Uninstallation
 ### Windows
